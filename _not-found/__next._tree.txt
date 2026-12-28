@@ -1,0 +1,6 @@
+:HL["/lax-toon/_next/static/chunks/0lo1991cur273.css","style"]
+:HL["/lax-toon/_next/static/chunks/01rlav0ng833q.css","style"]
+:HL["/lax-toon/_next/static/chunks/38zz6f44fgxi-.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"SuDHxVDDF-mR2hl6tl32H","t":{"t":{"s":"","h":84,"c":"$Q1"}}}
