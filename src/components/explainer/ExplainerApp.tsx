@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
+  Download,
   Pause,
   Play,
   RotateCcw,
@@ -10,6 +11,9 @@ import {
   Volume2,
   VolumeX,
 } from "lucide-react";
+
+const VIDEO_SRC = "/joshi-lacrosse-rules.mp4";
+const VIDEO_NAME = "joshi-lacrosse-rules.mp4";
 import { Button } from "@/components/ui/button";
 import { Slider } from "@/components/ui/slider";
 import {
@@ -130,9 +134,19 @@ export function ExplainerApp() {
             女子ラクロス ルール解説
           </h1>
         </div>
-        <p className="max-w-md text-sm leading-6 text-[#c5d2c8]">
-          日本ラクロス協会 2026年度女子ルールに沿った入門アニメです。再生ボタンで始まります。
-        </p>
+        <div className="flex max-w-md flex-col items-start gap-3">
+          <p className="text-sm leading-6 text-[#c5d2c8]">
+            日本ラクロス協会 2026年度女子ルールに沿った入門アニメです。再生ボタンで始まります。
+          </p>
+          <a
+            href={VIDEO_SRC}
+            download={VIDEO_NAME}
+            className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#e7c36a] px-4 text-sm font-medium text-[#1a1408]"
+          >
+            <Download className="size-4" />
+            動画を保存
+          </a>
+        </div>
       </header>
 
       <div className="grid min-w-0 gap-5 lg:grid-cols-[minmax(0,1fr)_280px]">
@@ -273,6 +287,42 @@ export function ExplainerApp() {
           </ol>
         </aside>
       </div>
+
+      <section className="rounded-3xl border border-white/10 bg-[#0b1c15] p-4 md:p-5">
+        <h2 className="font-display text-xl text-[#e7c36a]">スマホに保存する</h2>
+        <p className="mt-2 text-sm leading-6 text-[#c5d2c8]">
+          約2分30秒のMP4です。字幕と読み上げが入っています。ファイルサイズは約3.5MBです。
+        </p>
+        <video
+          className="mt-4 aspect-video w-full max-w-3xl rounded-2xl bg-black"
+          controls
+          playsInline
+          preload="metadata"
+          src={VIDEO_SRC}
+        >
+          お使いのブラウザでは動画を再生できません。
+        </video>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <a
+            href={VIDEO_SRC}
+            download={VIDEO_NAME}
+            className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#e7c36a] px-4 text-sm font-medium text-[#1a1408]"
+          >
+            <Download className="size-4" />
+            動画を保存
+          </a>
+          <a
+            href={VIDEO_SRC}
+            className="inline-flex h-10 items-center rounded-lg border border-white/15 px-4 text-sm text-[#f4efe4]"
+          >
+            動画ファイルを開く
+          </a>
+        </div>
+        <ul className="mt-4 space-y-2 text-sm leading-6 text-[#c5d2c8]">
+          <li>iPhone: 動画が開いたら、共有ボタンから「ビデオを保存」を選びます。</li>
+          <li>Android: 「動画を保存」を押すと、ダウンロードフォルダに入ります。</li>
+        </ul>
+      </section>
 
       <footer className="pb-4 text-xs leading-6 text-[#c5d2c8]">
         要約の対象は10人制の女子フィールドラクロスです。試合時間や細則は大会規約で変わることがあります。正式な判断は日本ラクロス協会の公式ルールブックを確認してください。
