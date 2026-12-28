@@ -13,9 +13,11 @@
 
 ## 公開ページ
 
-スマホやパソコンのブラウザで、次のURLから開けます。
+GitHub Pages を有効にすると、スマホやパソコンのブラウザで次のURLから開けます。
 
 https://nimototo.github.io/lax-toon/
+
+リポジトリの Settings → Pages で、Source を **GitHub Actions** にします。その後、`main` への push で自動公開されます。
 
 ## 起動
 
