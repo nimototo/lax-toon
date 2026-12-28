@@ -12,8 +12,8 @@ import {
   VolumeX,
 } from "lucide-react";
 
-const VIDEO_SRC = "/joshi-lacrosse-rules.mp4";
 const VIDEO_NAME = "joshi-lacrosse-rules.mp4";
+const VIDEO_SRC = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/${VIDEO_NAME}`;
 import { Button } from "@/components/ui/button";
 import { Slider } from "@/components/ui/slider";
 import {
